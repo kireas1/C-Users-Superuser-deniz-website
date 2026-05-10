@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deniz</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#c2185b;
+      color:#fce4ec;
+      overflow-x:hidden;
+    }
+
+    header{
+      height:100vh;
+      background: linear-gradient(135deg, #e91e63, #c2185b);
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero{
+      backdrop-filter: blur(3px);
+    }
+
+    .hero h1{
+      font-family:'Permanent Marker', cursive;
+      font-size:90px;
+      letter-spacing:3px;
+      text-shadow:0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .hero p{
+      margin-top:15px;
+      font-size:20px;
+      opacity:0.9;
+    }
+
+    section{
+      padding:80px 12%;
+    }
+
+    .story{
+      background:#fce4ec;
+      color:#c2185b;
+      padding:40px;
+      border-radius:25px;
+      transform:rotate(-1deg);
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      margin-bottom:60px;
+    }
+
+    .story h2{
+      font-family:'Permanent Marker', cursive;
+      font-size:40px;
+      margin-bottom:20px;
+      color:#e91e63;
+    }
+
+    .story p{
+      line-height:1.9;
+      font-size:17px;
+    }
+
+    .gallery-title{
+      text-align:center;
+      font-family:'Permanent Marker', cursive;
+      font-size:50px;
+      margin-bottom:40px;
+      color:#e91e63;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .photo{
+      background:#fce4ec;
+      padding:15px;
+      border-radius:10px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+      transform:rotate(calc(-2deg + 4deg * var(--r)));
+      transition:0.3s;
+    }
+
+    .photo:hover{
+      transform:scale(1.03) rotate(0deg);
+    }
+
+    .photo img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+      border-radius:5px;
+    }
+
+    .caption{
+      text-align:center;
+      margin-top:10px;
+      font-size:15px;
+    }
+
+    .quote{
+      margin-top:80px;
+      text-align:center;
+      font-size:28px;
+      font-style:italic;
+      opacity:0.8;
+      line-height:1.7;
+      color:#fce4ec;
+    }
+
+    footer{
+      text-align:center;
+      padding:50px 20px;
+      font-size:14px;
+      opacity:0.7;
+    }
+
+    @media(max-width:700px){
+
+      .hero h1{
+        font-size:60px;
+      }
+
+      .story{
+        padding:25px;
+      }
+
+      .gallery-title{
+        font-size:38px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="hero">
+      <h1>Deniz</h1>
+
+      <p>
+        my dearest friend, memories that last forever 💕
+      </p>
+    </div>
+
+  </header>
+
+  <section>
+
+    <div class="story">
+
+      <h2>A Message for You</h2>
+
+      <p>
+        Bak bunu her zaman söylemem kıymetini bil: Deniz, harbi iyi ki varsın. 11. sınıfa başladığımızda bu kadar yakın olacağımızı hiç düşünmemiştim ama şu an yanımda olman bile günüme yetiyor.
+      </p>
+
+      <br>
+
+      <p>
+        amam, mesajlara yüzyıl sonra dönüyorsun falan ama olsun, o kadar kusur kadi kızında da olur.En kötü zamanlarımda bile hep yanımda oldun, beni dinledin, güldürdün, bazen farkında olmadan bile moralimi düzelttin. En saçma anlarımda bile yanımda olduğun için, beni bir şekilde güldürdüğün için çok teşekkür ederim.
+      </p>
+
+      <br>
+
+      <p>
+        ilk basta senle hic arkadas olamicam enerjilerimiz uyusmuyor yok su bu falan diyordum senden baska konustugum veya dertlesebildigim kimse yok aw. Cidden en ufsk seylerde bile egleniyorum outerbanksi onermen yok tvd beraber dizi izlemek hepsinde cok mutluyum ve ne zaman onlari gordem aklima hep sen geleceksin.Belki bunu çok söylemiyorum ama hayatımda olduğun için gerçekten mutluyum Deniz
+      </p>
+
+    </div>
+
+    <h2 class="gallery-title">
+      ANILARIMIZ DAHA COK IFSALARIN GIBI :D
+    </h2>
+
+    <div class="gallery">
+
+      <div class="photo" style="--r:0.2">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.44 (1).jpeg">
+        <div class="caption">one of my favorite photos</div>
+      </div>
+
+      <div class="photo" style="--r:0.8">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.44 (2).jpeg">
+        <div class="caption">that day was actually perfect</div>
+      </div>
+
+      <div class="photo" style="--r:0.4">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.44 (3).jpeg">
+        <div class="caption">still remember this moment</div>
+      </div>
+
+      <div class="photo" style="--r:0.6">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.44 (4).jpeg">
+        <div class="caption">a beautiful day</div>
+      </div>
+
+      <div class="photo" style="--r:0.1">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.44 (5).jpeg">
+        <div class="caption">laughter and joy</div>
+      </div>
+
+      <div class="photo" style="--r:0.9">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.44.jpeg">
+        <div class="caption">unforgettable times</div>
+      </div>
+
+      <div class="photo" style="--r:0.3">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.45 (1).jpeg">
+        <div class="caption">together forever</div>
+      </div>
+
+      <div class="photo" style="--r:0.7">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.45 (2).jpeg">
+        <div class="caption">sweet memories</div>
+      </div>
+
+      <div class="photo" style="--r:0.5">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.45 (3).jpeg">
+        <div class="caption">heartwarming moments</div>
+      </div>
+
+      <div class="photo" style="--r:0.2">
+        <img src="Pictures/deniz/WhatsApp Image 2026-05-10 at 23.02.45.jpeg">
+        <div class="caption">our special bond</div>
+      </div>
+
+    </div>
+
+    <div class="quote">
+      “Some people end up becoming part of your life
+      without you even noticing when it happened.”
+    </div>
+
+  </section>
+
+  <footer>
+    made for deniz with love 
+    birazda ingilizce olsun  💖
+  </footer>
+
+</body>
+</html>
