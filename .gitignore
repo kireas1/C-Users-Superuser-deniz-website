@@ -1,0 +1,13 @@
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+
+# System files
+.DS_Store
+*.log
